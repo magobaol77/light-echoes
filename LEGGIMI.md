@@ -1,17 +1,28 @@
-# Light Echoes
+# Light Echoes 1.3 · tavolo di prova
 
-Apri **Light Echoes.html** con un browser e gioca in due sullo stesso schermo. Non richiede installazioni. Il font viene caricato da Google Fonts se la connessione è disponibile; in assenza di rete viene usato il font del browser.
+**Per aprirla:** doppio clic su `Light Echoes 1.3.html`. È un unico file: non servono altri file né un server.
 
-Prima del primo turno, ogni giocatore pesca 4 carte, ne gioca 2 sul proprio timer al costo indicato e scarta automaticamente le altre 2. Il mercato viene rivelato dopo il setup di entrambi. Per provare il setup con una partita già salvata, premi **Nuova partita**.
+Modalità: contro l'automa, due giocatori sullo stesso schermo, oppure **online**.
 
-1. Premi **Fai scorrere**.
-2. Seleziona una carta del mercato e premi **Prendi e prepara**, oppure seleziona una o due carte del tuo timer e premi **Accelera**.
-3. Seleziona le carte illuminate sul campo per muovere, attaccare o usare le abilità. Premi **Termina turno** per passare all’altro giocatore.
+## Partita online
 
-Il pulsante **Regole** contiene il regolamento e tutte le interpretazioni provvisorie delle carte incomplete. **Carte · 52** apre il catalogo. L’Excel originale è conservato senza modifiche.
+Funziona come in Lorenzo: serve internet, non serve registrarsi. Entrambi i giocatori devono avere **lo stesso file** (stessa versione).
 
-La partita si salva nel browser sul dispositivo in uso, quando il browser consente il salvataggio locale. Non è una partita sincronizzata tra dispositivi. **Annulla ultima azione** funziona durante la sessione corrente; dopo una riapertura la cronologia di annullamento riparte da zero.
+**Chi ospita** (gioca come Jade):
+1. Preme **Play online** in alto, poi **Open a room**.
+2. Manda all'altro il **codice di 5 lettere** che compare.
+3. La partita parte appena l'altro entra.
 
-I sorgenti modificabili sono in `game/dist`. Il file HTML unico è una copia autonoma degli stessi sorgenti. La pubblicazione online non è stata completata perché il componente Sites è divenuto indisponibile durante il lavoro.
+**L'altro giocatore** (gioca come Amber): preme **Play online**, scrive il codice e preme **Join**.
 
-Verifiche eseguite: ciclo delle sei tessere; ingresso delle carte; accelerazione; limite di attivazione; rinascita di Phenix; protezioni in combattimento; sconti; azioni aggiuntive; vittoria per castello e stelle; risoluzione dei percorsi delle abilità speciali e delle magie. Verificati nel browser scorrimento, reclutamento e cambio turno.
+- **Chi ospita fa girare la partita.** L'altro manda le sue mosse e riceve il tavolo aggiornato. Ognuno vede solo la propria mano e le proprie carte sul timer; quelle avversarie restano coperte.
+- **Se l'ospite perde la connessione**, la partita lo aspetta: rientra con **Join** e lo stesso codice.
+- **Se chi ospita chiude o ricarica la pagina**, usa **Play online → Reopen online game** e l'altro rientra da solo.
+- Il pallino nella barra in alto è verde quando si è collegati.
+- **Rete:** la connessione è diretta tra i browser (WebRTC). Il servizio gratuito PeerJS serve solo a farli incontrare con il codice. Su alcune reti molto chiuse, aziendali o scolastiche, può non riuscire.
+- **Dentro Claude** (anteprima dell'app su claude.ai) l'online non funziona: usa il file aperto dal computer.
+
+## Limiti noti
+
+- Chi ospita potrebbe, aprendo gli strumenti per sviluppatori del browser, vedere la mano dell'altro: per un playtest tra amici va bene.
+- Non c'è "annulla" e non c'è chat.
